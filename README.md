@@ -40,12 +40,11 @@ The following classification algorithms were explored:
 
 The best-performing model was selected based on evaluation metrics.
 
-## 📂 Project Structure
-app.py - Streamlit web application
-credit_card_fraud.ipynb - Data analysis and model training notebook
-model.pkl - Trained machine learning model
-scaler.pkl - Feature scaling object
-requirements.txt - Required Python libraries
-README.md -  Project documentation
-sample_df - sample dataset for demo
-sample_transactions.csv - sample file for demo
+##  Project Structure
+-app.py -> Streamlit web application
+-credit_card_fraud.ipynb -> Data analysis and model training notebook
+-model.pkl -> Trained machine learning model
+-scaler.pkl -> Feature scaling object
+-requirements.txt -> Required Python libraries
+-README.md -> Project documentation
+-demo_transactions -> sample dataset for demo
